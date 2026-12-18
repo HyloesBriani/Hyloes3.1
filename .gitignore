@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+workspace/uploads/*
+workspace/outputs/*
+!workspace/uploads/.gitkeep
+!workspace/outputs/.gitkeep
